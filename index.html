@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ессентуки Недвижимость — квартиры и дома в Ессентуках</title>
+  <meta name="description" content="Продажа квартир и домов в Ессентуках. Поможем купить недвижимость в курортном городе.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="top">
+    <div class="container topbar">
+      <a href="#top" class="logo">
+        <span class="logo__mark">Е</span>
+        <span class="logo__text">Ессентуки<small>Недвижимость</small></span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Основная навигация">
+        <ul class="nav-desktop__list">
+          <li><a href="#advantages">Преимущества</a></li>
+          <li><a href="#catalog">Каталог</a></li>
+          <li><a href="#why">Почему мы</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <a href="#contacts" class="btn btn--orange topbar__cta">Связаться</a>
+
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Мобильное меню -->
+    <nav class="mobile-menu" aria-label="Мобильная навигация">
+      <ul>
+        <li><a href="#advantages">Преимущества</a></li>
+        <li><a href="#catalog">Каталог</a></li>
+        <li><a href="#why">Почему мы</a></li>
+        <li><a href="#reviews">Отзывы</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+      <a href="tel:+78000000000" class="mobile-menu__phone">+7 (800) 000-00-00</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__bg"></div>
+      <div class="container hero__content">
+        <p class="hero__eyebrow">Курортный город Ессентуки</p>
+        <h1>Квартиры и дома в Ессентуках</h1>
+        <p class="hero__subtitle">Поможем купить недвижимость в одном из самых красивых городов Кавказских Минеральных Вод. Подберём вариант под ваш бюджет и задачи.</p>
+        <div class="hero__actions">
+          <a href="#catalog" class="btn btn--orange">Смотреть каталог</a>
+          <a href="#contacts" class="btn btn--outline">Получить консультацию</a>
+        </div>
+        <div class="hero__stats">
+          <div><strong>120+</strong><span>объектов в базе</span></div>
+          <div><strong>10 лет</strong><span>на рынке КМВ</span></div>
+          <div><strong>24/7</strong><span>на связи</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ADVANTAGES ============ -->
+    <section class="section" id="advantages">
+      <div class="container">
+        <h2 class="section-title">Почему покупают недвижимость в Ессентуках</h2>
+        <div class="advantages__grid">
+          <div class="advantage">
+            <div class="advantage__icon">01</div>
+            <h3>Экология и климат</h3>
+            <p>Чистый горный воздух, минеральные источники и мягкий климат круглый год.</p>
+          </div>
+          <div class="advantage">
+            <div class="advantage__icon">02</div>
+            <h3>Курортная инфраструктура</h3>
+            <p>Санатории, парки, лечебные процедуры и развитая городская среда.</p>
+          </div>
+          <div class="advantage">
+            <div class="advantage__icon">03</div>
+            <h3>Доступные цены</h3>
+            <p>Стоимость квадратного метра ниже, чем в крупных городах, при высоком качестве жизни.</p>
+          </div>
+          <div class="advantage">
+            <div class="advantage__icon">04</div>
+            <h3>Инвестиционная привлекательность</h3>
+            <p>Курортная недвижимость стабильно растёт в цене и пользуется спросом у арендаторов.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CATALOG ============ -->
+    <section class="section section--dark" id="catalog">
+      <div class="container">
+        <h2 class="section-title">Каталог объектов</h2>
+        <p class="section-subtitle">Выберите подходящий вариант — наши специалисты свяжутся с вами для уточнения деталей.</p>
+
+        <!-- Фильтр -->
+        <form class="filter" id="catalogFilter">
+          <div class="filter__group">
+            <label for="filterType">Тип объекта</label>
+            <select id="filterType" name="type">
+              <option value="all">Все</option>
+              <option value="flat">Квартира</option>
+              <option value="house">Дом</option>
+              <option value="townhouse">Таунхаус</option>
+            </select>
+          </div>
+          <div class="filter__group">
+            <label for="filterPrice">Цена до</label>
+            <select id="filterPrice" name="price">
+              <option value="all">Любая</option>
+              <option value="3000000">3 000 000 ₽</option>
+              <option value="5000000">5 000 000 ₽</option>
+              <option value="8000000">8 000 000 ₽</option>
+              <option value="15000000">15 000 000 ₽</option>
+            </select>
+          </div>
+          <button type="reset" class="btn btn--outline filter__reset">Сбросить</button>
+        </form>
+
+        <div class="catalog__grid" id="catalogGrid">
+          <article class="card" data-type="flat" data-price="4200000">
+            <img src="img/flat-1.jpg" alt="2-комнатная квартира в Ессентуках" loading="lazy">
+            <div class="card__body">
+              <span class="card__tag">Квартира</span>
+              <h3>2-комн. квартира, 54 м²</h3>
+              <p class="card__address">ул. Ленина, 15</p>
+              <p class="card__price">4 200 000 ₽</p>
+              <button type="button" class="btn btn--orange card__btn">Подробнее</button>
+            </div>
+          </article>
+
+          <article class="card" data-type="flat" data-price="6100000">
+            <img src="img/flat-2.jpg" alt="3-комнатная квартира в Ессентуках" loading="lazy">
+            <div class="card__body">
+              <span class="card__tag">Квартира</span>
+              <h3>3-комн. квартира, 78 м²</h3>
+              <p class="card__address">ул. Пятигорская, 42</p>
+              <p class="card__price">6 100 000 ₽</p>
+              <button type="button" class="btn btn--orange card__btn">Подробнее</button>
+            </div>
+          </article>
+
+          <article class="card" data-type="flat" data-price="2900000">
+            <img src="img/flat-3.jpg" alt="1-комнатная квартира в Ессентуках" loading="lazy">
+            <div class="card__body">
+              <span class="card__tag">Квартира</span>
+              <h3>1-комн. квартира, 36 м²</h3>
+              <p class="card__address">ул. Шмидта, 8</p>
+              <p class="card__price">2 900 000 ₽</p>
+              <button type="button" class="btn btn--orange card__btn">Подробнее</button>
+            </div>
+          </article>
+
+          <article class="card" data-type="house" data-price="12500000">
+            <img src="img/flat-4.jpg" alt="Дом в Ессентуках" loading="lazy">
+            <div class="card__body">
+              <span class="card__tag">Дом</span>
+              <h3>Дом 180 м² с участком</h3>
+              <p class="card__address">ул. Бештаугорская</p>
+              <p class="card__price">12 500 000 ₽</p>
+              <button type="button" class="btn btn--orange card__btn">Подробнее</button>
+            </div>
+          </article>
+
+          <article class="card" data-type="townhouse" data-price="7800000">
+            <img src="img/flat-5.jpg" alt="Таунхаус в Ессентуках" loading="lazy">
+            <div class="card__body">
+              <span class="card__tag">Таунхаус</span>
+              <h3>Таунхаус, 120 м²</h3>
+              <p class="card__address">ул. Курортная</p>
+              <p class="card__price">7 800 000 ₽</p>
+              <button type="button" class="btn btn--orange card__btn">Подробнее</button>
+            </div>
+          </article>
+
+          <article class="card" data-type="flat" data-price="4700000">
+            <img src="img/flat-6.jpg" alt="Квартира с видом на парк" loading="lazy">
+            <div class="card__body">
+              <span class="card__tag">Квартира</span>
+              <h3>2-комн. квартира, 60 м²</h3>
+              <p class="card__address">ул. Пушкина, 23</p>
+              <p class="card__price">4 700 000 ₽</p>
+              <button type="button" class="btn btn--orange card__btn">Подробнее</button>
+            </div>
+          </article>
+        </div>
+
+        <p class="catalog__empty" id="catalogEmpty" hidden>Ничего не найдено. Попробуйте изменить фильтр.</p>
+      </div>
+    </section>
+
+    <!-- ============ WHY US ============ -->
+    <section class="section" id="why">
+      <div class="container why">
+        <div class="why__text">
+          <h2 class="section-title">Почему мы</h2>
+          <ul class="why__list">
+            <li>Проверяем каждый объект и документы перед показом</li>
+            <li>Помогаем с ипотекой и подбором банка</li>
+            <li>Сопровождаем сделку до регистрации права</li>
+            <li>Знаем все районы Ессентуков и их особенности</li>
+          </ul>
+        </div>
+        <div class="why__visual">
+          <img src="img/hero.jpg" alt="Ессентуки" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section class="section section--light" id="reviews">
+      <div class="container">
+        <h2 class="section-title section-title--center">Отзывы клиентов</h2>
+
+        <div class="slider" id="reviewsSlider">
+          <div class="slider__track">
+            <div class="slide">
+              <p class="slide__text">«Помогли найти квартиру мечты в центре Ессентуков. Все документы проверили, сделку сопроводили. Очень довольны!»</p>
+              <p class="slide__author">Анна и Сергей, купили 2-комн. квартиру</p>
+            </div>
+            <div class="slide">
+              <p class="slide__text">«Хотели дом для постоянного проживания. Риелтор подобрал варианты, показал плюсы и минусы каждого. В итоге купили отличный дом!»</p>
+              <p class="slide__author">Михаил, купил дом 180 м²</p>
+            </div>
+            <div class="slide">
+              <p class="slide__text">«Обращались за консультацией по ипотеке. Всё объяснили, помогли собрать документы и одобрили кредит с первого раза.»</p>
+              <p class="slide__author">Елена, купила 1-комн. квартиру</p>
+            </div>
+          </div>
+          <div class="slider__controls">
+            <button type="button" class="slider__btn" id="sliderPrev" aria-label="Предыдущий отзыв">‹</button>
+            <div class="slider__dots" id="sliderDots"></div>
+            <button type="button" class="slider__btn" id="sliderNext" aria-label="Следующий отзыв">›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--dark" id="contacts">
+      <div class="container contact">
+        <div class="contact__info">
+          <h2 class="section-title">Свяжитесь с нами</h2>
+          <p>Оставьте заявку — подберём объекты под ваш запрос и бюджет.</p>
+          <div class="contact__details">
+            <a href="tel:+78000000000">+7 (800) 000-00-00</a>
+            <a href="mailto:info@essentuki-realty.ru">info@essentuki-realty.ru</a>
+            <p>г. Ессентуки, ул. Примерная, 1</p>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <input type="text" name="name" placeholder="Ваше имя" required>
+          <input type="tel" name="phone" placeholder="Телефон" required>
+          <textarea name="message" placeholder="Какая недвижимость вас интересует?" rows="4"></textarea>
+          <label class="contact-form__agree">
+            <input type="checkbox" name="agree" required>
+            <span>Соглашаюсь на обработку персональных данных</span>
+          </label>
+          <button type="submit" class="btn btn--orange" id="submitBtn">Отправить заявку</button>
+          <p class="contact-form__error" id="formError" role="alert"></p>
+          <p class="contact-form__success" id="formSuccess" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#top" class="logo">
+          <span class="logo__mark">Е</span>
+          <span class="logo__text">Ессентуки<small>Недвижимость</small></span>
+        </a>
+        <p>© 2025 Ессентуки Недвижимость. Все права защищены.</p>
+      </div>
+      <div class="footer__socials">
+        <a href="#" aria-label="Telegram">TG</a>
+        <a href="#" aria-label="WhatsApp">WA</a>
+        <a href="#" aria-label="VK">VK</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
